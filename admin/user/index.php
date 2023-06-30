@@ -10,7 +10,7 @@ $baseUrl ='../';
 <div class="row" style="margin-top: 30px;">
    <div class="col-md-12 table-responsive">
     <h4>Quản lý người dùng</h4>
-    <button class="btn btn-success">Thêm tài khoản</button>
+    <a href="edit.php"> <button class="btn btn-success">Thêm tài khoản</button></a>
     <table class="table table-bordered table-hover" style="margin-top: 30px;">
         <thead>
             <th>STT</th>
