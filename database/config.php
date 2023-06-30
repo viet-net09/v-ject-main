@@ -1,4 +1,5 @@
 <?php
+//
 define('HOST', 'localhost');
 define('DATABASE', 'food');
 define('USERNAME', 'root');
